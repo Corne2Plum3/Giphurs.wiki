@@ -25,7 +25,7 @@ It has to be noted that to look nice and to avoid that effect where some glyphs 
 |Cyan  |Uppercase |   160|   180|   320|   360|
 |Green |Lowercase |   168|   190|   336|   380|
 |Orange|Exponents |   120|   135|   240|   270|
-|Yellow|Accents   |  ~140|  ~134|  ~190|  ~268|
+|Yellow|Accents   |  ~134|  ~140|  ~190|  ~268|
 |Amber |Accents   |  ~117|  ~128|  ~150|  ~160|
 
 * **Cyan**: Thickness mainly used for uppercase letters and numbers (see table below).
