@@ -22,8 +22,8 @@ It has to be noted that to look nice and to avoid that effect where some glyphs 
 
 |Color |Main usage|Horizontal (w=400)|Vertical (w=400)|Horizontal (w=900)|Vertical (w=900)|
 |------|----------|------------------|----------------|------------------|----------------|
-|Cyan  |Uppercase |   160|   180|   320|   360|
-|Green |Lowercase |   168|   190|   336|   380|
+|Cyan  |Lowercase |   168|   190|   336|   380|
+|Green |Uppercase |   160|   180|   320|   360|
 |Orange|Exponents |   120|   135|   240|   270|
 |Yellow|Accents   |  ~134|  ~140|  ~190|  ~268|
 |Amber |Accents   |  ~117|  ~128|  ~150|  ~160|
