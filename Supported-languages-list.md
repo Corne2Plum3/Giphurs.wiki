@@ -1,6 +1,6 @@
 Source: [Hyperglot](https://github.com/rosettatype/hyperglot)
 
-As of version **v1.0.0**, a total of **604** languages is supported.
+As of version **1.0.0**, a total of **604** languages is supported.
 
 ## Full list
 
