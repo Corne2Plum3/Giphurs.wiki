@@ -53,6 +53,29 @@ There isn't anything among the excepted names for any weight above 900 (for this
 
 "ExtraBlack" is used, as it's how fonts with weight 1000 that are actually on Google Fonts name their weight 1000. (I forgot the examples aaaahhhh...) 
 
+### kerning_for_non_ligated_sequences [code: lacks-kern-info]
+
+For the following, I think a kerning of 0 is good, so I don't think it's going to be an issue:
+```
+equal + equal                                                                                                                                                                                                           
+equal + greater                                                                                                                                                                                                         
+f.ss08 + f.ss08                                                                                                                                                                                                         
+f.ss08 + i.ss08                                                                                                                                                                                                         
+f.ss08 + j.ss08                                                                                                                                                                                                         
+f.ss08 + l.ss08                                                                                                                                                                                                         
+f.ss08 + t.ss08                                                                                                                                                                                                         
+hyphen + greater                                                                                                                                                                                                        
+hyphen + hyphen                                                                                                                                                                                                         
+less + equal                                                                                                                                                                                                            
+less + hyphen
+```
+
+If there's something that isn't on the list, should be checked manually.
+
+### mandatory_avar_table WARN [code: missing-avar]
+
+Fontmake doesn't generate it as the weight axis is linear (100-400 and 400-1000). It's intended.
+
 ### outline_alignment_miss: WARN [code: found-misalignments]
 
 Should be checked individually, as it may be an accident but not always.
@@ -79,10 +102,6 @@ Should be checked, but it is excepted as a design choice on the following (inclu
 * Exclamation
 * Asterisk
 * Quotes (single, doubles, etc.)
-
-### mandatory_avar_table WARN [code: missing-avar]
-
-Fontmake doesn't generate it as the weight axis is linear (100-400 and 400-1000). It's intended.
 
 ### usweightclass FAIL [code: bad-value]
 
