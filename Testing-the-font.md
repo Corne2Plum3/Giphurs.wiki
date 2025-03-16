@@ -1,3 +1,6 @@
+> [!WARNING]  
+> This page is outdated and should be updated, as the testing workflow has been changed ([#43](https://github.com/Corne2Plum3/Giphurs/pull/43))
+
 Before pushing a pull request to the master branch, to ensure to always have something that works, the compilation process through `make fonts` **must be a success** and not be interrupted because of an error, which usually means that something isn't valid with the UFO files, for example (not a full list):
 * A glyph is invalid
 * A glyph does not have the same amount/types of points across all weights
