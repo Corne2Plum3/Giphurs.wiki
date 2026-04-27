@@ -35,11 +35,11 @@ The font is designed using these 3 weights: *Thin*, *Regular* and *ExtraBlack* (
 
 The shape of a glyph may impact how the height of a glyph is perceived, especially if the top or bottom is sharp. In the picture below, on the left, the vertical line looks taller than the circle and the triangle. To compensate this issue, we apply an overshoot (if it's at the top) and/or an undershoot (if it's a the bottom), where the glyphs slightly goes over/under the line. An example is given on the picture above at the right.
 
-<img height="300" alt="overshoot" src="https://github.com/user-attachments/assets/9ad48046-ef13-467d-8fd0-f6cc0569a09d" />
+![overshoot](https://github.com/user-attachments/assets/9ad48046-ef13-467d-8fd0-f6cc0569a09d)
 
 For *Giphurs*, the value of overshoot/undershoot is given for round glyphs such as `Q`, `o`, `n` or `2` (top only) in the table below (there's no pointy glyphs like the triangle).
 
-<img width="489" height="200" alt="overshoot_2" src="https://github.com/user-attachments/assets/31861afb-9077-406d-b7d3-7b906377a7a4" />
+![overshoot_2](https://github.com/user-attachments/assets/31861afb-9077-406d-b7d3-7b906377a7a4)
 
 | Category \\ Weight | 100 | 400 | 1000 |
 |----|----|----|----|
@@ -54,7 +54,7 @@ The table below does not cover all glyphs, but you might want to use lower value
 
 *Number after the `@` is the weight.*
 
-<img height="300" alt="spacing" src="https://github.com/user-attachments/assets/fa53752f-d9a4-41df-a718-31313b62eee2" />
+![spacing](https://github.com/user-attachments/assets/fa53752f-d9a4-41df-a718-31313b62eee2)
 
 | Category | n @ 100 | o @ 100 | x @ 100 | n @ 400 | o @ 400 | x @ 400 | n @ 1000 | o @ 1000 | x @ 1000 |
 |----|----|----|----|----|----|----|----|----|----|
@@ -69,7 +69,7 @@ The table below does not cover all glyphs, but you might want to use lower value
 
 *Giphurs* is a sans-serif font, meaning the strokes width should be consistent. However, to achieve this look of consistency, the vertical and horizontal lines don't have the same thickness ([the horizontal lines should be thinner than the vertical ones](http://designwithfontforge.com/en-US/Trusting_Your_Eyes.html)). The table below gives the thickness mainly used in the font. For diagonal lines there isn't any values, use your eyes to decides what looks the best. Also, you might want to use thinner stroke if the glyph is visually dense (such as `#` or `8` for example).
 
-<img height="300" alt="stroke_thickness" src="https://github.com/user-attachments/assets/05d0b93d-bac9-4f23-9bf1-13b26c2fafcb" />
+![stroke_thickness](https://github.com/user-attachments/assets/05d0b93d-bac9-4f23-9bf1-13b26c2fafcb)
 
 *Number after the `@` is the weight.*
 
@@ -91,7 +91,7 @@ Dots are perfect circles with the following diameters:
 
 All terminals (end of strokes) are simples lines. They can be vertical, horizontal, **15°** or **30°** angles to a vertical or a horizontal line. For large arcs ending on a vertical seen such as `2` and `?`, a slanted terminal as seen in the picture can also be used.
 
-<img height="350" alt="terminals" src="https://github.com/user-attachments/assets/db8e01b1-9653-4615-b8ed-1258c6237f4a" />
+![terminals](https://github.com/user-attachments/assets/db8e01b1-9653-4615-b8ed-1258c6237f4a)
 
 In the picture, red lines are horizontal and blue lines are vertical lines.
 
