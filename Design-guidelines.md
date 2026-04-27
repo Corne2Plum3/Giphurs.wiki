@@ -95,6 +95,12 @@ All terminals (end of strokes) are simples lines. They can be vertical, horizont
 
 In the picture, red lines are horizontal and blue lines are vertical lines.
 
+### Vertical metrics
+
+A glyph should have all points between **-568** and **2122** (I forgot the max value sorry) in height.
+
+![vertical_metrics](https://github.com/user-attachments/assets/41c28cb0-e47b-490d-b13f-b1c19f8cc52b)
+
 ## Quick build
 
 This section shows how to build some glyphs inside FontForge. Note that the glyphs might need adjustements after following those steps.
