@@ -124,11 +124,11 @@ This section shows how to build some glyphs inside FontForge. Note that the glyp
 
 ### Italics
 
-#### Step 1
+**Step 1**
 *Element > Style > Oblique*:
 * angle = **-10** degrees
 
-#### Step 2
+**Step 2**
 *Element > Transformations > Transform*:
 * Origin: Center of Selection
 * Move: **X = -130**, **Y = 0**
