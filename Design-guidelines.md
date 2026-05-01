@@ -130,18 +130,25 @@ This section shows how to build some glyphs inside FontForge. Note that the glyp
 
 ### Italics
 
-**Step 1**
-*Element > Style > Oblique*:
-* angle = **-10** degrees
+1. Element > Style > Oblique*:
+    * angle = **-10** degrees
 
-**Step 2**
-*Element > Transformations > Transform*:
-* Origin: Center of Selection
-* Move: **X = -130**, **Y = 0**
-* Transform width too **OFF**
-* Transform kerning classes too **OFF**
-* Transform simple positioning features and kern pairs **OFF**
-* Round to int **ON**
+2. Element > Transformations > Transform*:
+    * Origin: Center of Selection
+    * Move: **X = -130**, **Y = 0**
+    * Transform width too **OFF**
+    * Transform kerning classes too **OFF**
+    * Transform simple positioning features and kern pairs **OFF**
+    * Round to int **OFF**
+
+3. Element > Add Extrema
+
+4. Element > Simplify (you might want tp
+
+>[!IMPORTANT]
+>The goal of steps 3 and 4 is to get rid of points that does not have vertical or horizonal tangents. Using the simplify too might not give the same amount of points for every weight. As every weight **must** have the same amount of points, you might have to manually add some after step 4.
+
+5. Round > To Int
 
 ### Small caps
 
