@@ -1,6 +1,6 @@
 # Design guidelines
 
-*Updated to version **2.1.0**.
+Updated to version **2.1.0**.
 
 Some not-so-much nonsense explaining how most glyphs of the font are designed. Worth reading if you want to create new glyphs or redesign already existing ones.
 
