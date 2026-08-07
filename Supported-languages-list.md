@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is outdated.
+
 Source: [Hyperglot](https://hyperglot.rosettatype.com/checker)
 
 As of version **1.0.0**, a total of **604** languages is supported.
