@@ -1,17 +1,1285 @@
-Source: [Hyperglot](https://github.com/rosettatype/hyperglot)
+Source: [Hyperglot](https://hyperglot.rosettatype.com/checker)
 
 As of version **1.0.0**, a total of **604** languages is supported.
 
 ## Full list
+Abaza
 
-### Cyrillic script (92 languages)
+Abidji
 
-Abaza, Abkhazian, Adyghe, Aghul, Andi, Archi, Avaric, Bashkir, Belarusian, Bezhta, Budukh, Bulgarian, Central Siberian Yupik, Chamalal, Chechen, Chinese Buriat, Chukot, Chuvash, Crimean Tatar, Dargwa, Dido, Dolgan, Dungan, Eastern Mari, Erzya, Even, Evenki, Forest Enets, Gilyak, Halh Mongolian, Hunzib, Ingush, Itelmen, Judeo-Tat, Kabardian, Kalmyk, Karachay-Balkar, Karaim, Karata, Kazakh, Ket, Khakas, Khanty, Khinalugh, Kildin Sami, Kirghiz, Komi-Permyak, Komi-Zyrian, Koryak, Krymchak, Kumyk, Lak, Lezghian, Macedonian, Mansi, Moksha, Mongolian Buriat, Montenegrin, Muslim Tat, Nanai, Nenets, Nganasan, Nogai, North Azerbaijani, Northern Altai, Northern Kurdish, Northern Yukaghir, Orok, Ossetian, Russian, Russian Buriat, Rusyn, Rutul, Selkup, Serbian, Shor, Shughni, Southern Altai, Southern Yukaghir, Tabassaran, Tajik, Tatar, Tsakhur, Tundra Enets, Tuvinian, Udi, Udmurt, Ukrainian, Urum, Western Mari, Yagnobi, Yakut
+Abkhazian
 
-### Latin script (510 languages)
+Abron
 
-Abidji, Abron, Abua, Acheron, Achinese, Acholi, Achuar-Shiwiar, Adamawa Fulfulde, Adangme, Adele, Afar, Afrikaans, Aghem, Agni, Aguaruna, Ahanta, Ahtna, Aja (Benin), Akebu, Akoose, Alekano, Aleut, Alutiiq, Amahuaca, Amarakaeri, Amis, Anaang, Andaandi, Dongolawi, Angas, Anii, Anufo, Anuta, Ao Naga, Apinayé, Arabela, Aragonese, Arbëreshë Albanian, Arvanitika Albanian, Asháninka, Ashéninka Perené, Asturian, Asu (Tanzania), Atayal, Avatime, Awa-Cuaiquer, Awetí, Awing, Ayizo Gbe, Baatonum, Bafia, Bagirmi Fulfulde, Balante-Ganja, Balinese, Balkan Romani, Bambara, Banjar, Baoulé, Bari, Basa (Cameroon), Basque, Bassari, Batak Dairi, Batak Karo, Batak Mandailing, Batak Simalungun, Batak Toba, Bemba (Zambia), Bena (Tanzania), Biali, Bikol, Bini, Bislama, Bissa, Boko (Benin), Bomu, Bora, Borana-Arsi-Guji Oromo, Borgu Fulfulde, Bosnian, Bouna Kulango, Breton, Buginese, Bushi, Candoshi-Shapra, Caquinte, Caribbean Hindustani, Cashibo-Cacataibo, Cashinahua, Catalan, Cebuano, Central Atlas Tamazight, Central Aymara, Central Kurdish, Central Nahuatl, Central-Eastern Niger Fulfulde, Cerma, Chachi, Chamorro, Chavacano, Chayahuita, Chiga, Chiltepec Chinantec, Chokwe, Chuukese, Cimbrian, Cofán, Congo Swahili, Cook Islands Māori, Cornish, Corsican, Creek, Crimean Tatar, Croatian, Czech, Dagbani, Danish, Dehu, Dendi (Benin), Dimli, Dinka, Ditammari, Duala, Dutch, Dyan, Dyula, Eastern Arrernte, Eastern Maninkakan, Eastern Oromo, Efik, Embu, English, Ese Ejja, Ewe, Ewondo, Falam Chin, Fanti, Farefare, Faroese, Fe'Fe', Fijian, Filipino, Finnish, Fon, Foodo, French, Friulian, Ga, Gagauz, Galician, Ganda, Garifuna, Ga’anda, Gen, German, Gheg Albanian, Gilbertese, Gonja, Gooniyandi, Gourmanchéma, Guadeloupean Creole French, Guinea Kpelle, Gusii, Gwichʼin, Haitian, Hakha Chin, Hani, Hassaniyya, Hausa, Hawaiian, Hiligaynon, Ho-Chunk, Hopi, Huastec, Hungarian, Hän, Ibibio, Icelandic, Idoma, Igbo, Iloko, Inari Sami, Indonesian, Irish, Istro Romanian, Italian, Ixcatlán Mazatec, Jamaican Creole English, Japanese, Javanese, Jenaama Bozo, Jola-Fonyi, K'iche', Kabiyè, Kabuverdianu, Kabyle, Kaingang, Kako, Kala Lagaw Ya, Kalaallisut, Kalenjin, Kamba (Kenya), Kanuri, Kaonde, Kaqchikel, Kara-Kalpak, Karelian, Kasem, Kashubian, Kekchí, Kenzi, Mattokki, Khasi, Khoekhoe, Kikuyu, Kimbundu, Kinyarwanda, Kirmanjki, Kituba (DRC), Kongo, Konzo, Koyra Chiini Songhay, Koyraboro Senni Songhai, Krio, Kuanyama, Kusaal, Kven Finnish, Kwak’wala, Kwasio, Kölsch, Ladin, Ladino, Lakota, Lama, Lamnso', Langi, Latgalian, Ligurian, Lingala, Lithuanian, Lobi, Lombard, Low German, Lower Sorbian, Lozi, Luba-Katanga, Luba-Lulua, Lukpa, Lule Sami, Luo (Kenya and Tanzania), Luxembourgish, Maasina Fulfulde, Macedo-Romanian, Madurese, Makhuwa, Makhuwa-Meetto, Makonde, Makwe, Malagasy, Malaysian, Maltese, Mam, Mamara Senoufo, Mandinka, Mandjak, Mankanya, Manx, Maore Comorian, Maori, Mapudungun, Masai, Masana, Matsés, Mauritian Creole, Mbelime, Medumba, Megleno Romanian, Mende (Sierra Leone), Meriam Mir, Meru, Meta’, Metlatónoc Mixtec, Mezquital Otomi, Mi'kmaq, Minangkabau, Mirandese, Miyobe, Mizo, Moba, Mohawk, Montagnais, Montenegrin, Mossi, Mundang, Munsee, Murrinh-Patha, Murui Huitoto, Muslim Tat, Mwani, Ménik, Mískito, Naga Pidgin, Nateni, Ndonga, Ndrulo, Neapolitan, Ngazidja Comorian, Ngiemboon, Ngomba, Nigerian Fulfulde, Niuean, Nobiin, Nomatsiguenga, Noon, North Azerbaijani, North Marquesan, North Ndebele, Northeastern Dinka, Northern Bobo Madaré, Northern Dagara, Northern Kissi, Northern Kurdish, Northern Qiandong Miao, Northern Sami, Northern Uzbek, Norwegian, Nuer, Nuuchahnulth, Nyamwezi, Nyanja, Nyankole, Nyemba, Nzima, Occitan, Ojitlán Chinantec, Omaha-Ponca, Orma, Oroqen, Otuho, Palauan, Paluan, Pampanga, Papantla Totonac, Papiamento, Paraguayan Guaraní, Pedi, Picard, Pichis Ashéninka, Piemontese, Pijin, Pintupi-Luritja, Pipil, Pite Sami, Pohnpeian, Polish, Portuguese, Potawatomi, Prussian, Pulaar, Pular, Purepecha, Páez, Quechua, Romanian, Romansh, Rotokas, Rundi, Rwa, Saafi-Saafi, Samburu, Samoan, Sango, Sangu (Tanzania), Saramaccan, Sardinian, Saxwe Gbe, Scots, Scottish Gaelic, Secoya, Sena, Serbian, Serer, Seri, Seselwa Creole French, Shambala, Sharanahua, Shawnee, Shilluk, Shipibo-Conibo, Shona, Shuar, Sicilian, Silesian, Siona, Skolt Sami, Slovak, Slovenian, Soga, Somali, Soninke, South Azerbaijani, South Marquesan, South Ndebele, Southern Aymara, Southern Bobo Madaré, Southern Dagaare, Southern Qiandong Miao, Southern Sami, Southern Sotho, Spanish, Squamish, Sranan Tongo, Standard Estonian, Standard Latvian, Standard Malay, Sukuma, Sundanese, Susu, Swahili, Swati, Swedish, Swiss German, Syenara Senoufo, Tachelhit, Tagalog, Tahitian, Taita, Talysh, Tasawaq, Tawallammat Tamajaq, Tedim Chin, Tem, Teso, Tetum, Tetun Dili, Thompson, Ticuna, Tigon Mbembe, Timne, Tiv, Tiéyaxo Bozo, Tlingit, Toba, Tojolabal, Tok Pisin, Tokelau, Toma, Tonga (Tonga Islands), Tonga (Zambia), Tosk Albanian, Totontepec Mixe, Tsafiki, Tsakhur, Tsonga, Tswana, Tumbuka, Turkish, Turkmen, Tuvalu, Twi, Tzeltal, Tzotzil, Uab Meto, Umbundu, Ume Sami, Upper Guinea Crioulo, Upper Sorbian, Urarina, Venda, Venetian, Veps, Vietnamese, Vlax Romani, Võro, Waama, Waci Gbe, Wallisian, Walloon, Walser, Wamey, Wangaaybuwan-Ngiyambaa, Waorani, Waray (Philippines), Warlpiri, Wasa, Wayuu, Welsh, West Central Oromo, West-Central Limba, Western Abnaki, Western Frisian, Western Niger Fulfulde, Wik-Mungkan, Wiradjuri, Wolof, Xavánte, Xhosa, Xwela Gbe, Yagua, Yanesha', Yangben, Yanomamö, Yao, Yapese, Yindjibarndi, Yom, Yoruba, Yucateco, Zarma, Zulu, Zuni, Záparo
+Abua
 
-### Greek script (2 languages)
+Acheron
 
-Arvanitika Albanian, Modern Greek
+Achinese
+
+Acholi
+
+Achuar
+Shiwiar
+
+Adamawa Fulfulde
+
+Adangme
+
+Adele
+
+Adyghe
+
+Afar
+
+Afrikaans
+
+Aghem
+
+Aghul
+
+Agni
+
+Aguaruna
+
+Ahanta
+
+Ahtna
+
+Aja (Benin)
+
+Akebu
+
+Akoose
+
+Alekano
+
+Aleut
+
+Algonquin
+
+Alutiiq
+
+Amahuaca
+
+Amarakaeri
+
+Amis
+
+Anaang
+
+Andaandi
+
+Andi
+
+Angas
+
+Anii
+
+Anufo
+
+Anuta
+
+Ao Naga
+
+Apinayé
+
+Arabela
+
+Aragonese
+
+Arbëreshë Albanian
+
+Archi
+
+Arvanitika Albanian
+
+Asháninka
+
+Ashéninka Perené
+
+Asturian
+
+Asu (Tanzania)
+
+Atayal
+
+Avaric
+
+Avatime
+
+Awa
+Cuaiquer
+
+Awetí
+
+Awing
+
+Ayizo Gbe
+
+Baatonum
+
+Bafia
+
+Bagirmi Fulfulde
+
+Balante
+Ganja
+
+Balinese
+
+Balkan Romani
+
+Bambara
+
+Banjar
+
+Baoulé
+
+Bari
+
+Basa (Cameroon)
+
+Bashkir
+
+Basque
+
+Bassari
+
+Batak Dairi
+
+Batak Karo
+
+Batak Mandailing
+
+Batak Simalungun
+
+Batak Toba
+
+Belarusian
+
+Bemba (Zambia)
+
+Bena (Tanzania)
+
+Bezhta
+
+Biali
+
+Bikol
+
+Bini
+
+Bislama
+
+Bissa
+
+Boko (Benin)
+
+Bomu
+
+Bora
+
+Borana
+Arsi
+Guji Oromo
+
+Borgu Fulfulde
+
+Bosnian
+
+Bouna Kulango
+
+Breton
+
+Buamu
+
+Budukh
+
+Buginese
+
+Bulgarian
+
+Bushi
+
+Candoshi
+Shapra
+
+Caquinte
+
+Caribbean Hindustani
+
+Cashibo
+Cacataibo
+
+Cashinahua
+
+Catalan
+
+Cebuano
+
+Central Atlas Tamazight
+
+Central Aymara
+
+Central Kurdish
+
+Central Nahuatl
+
+Central Siberian Yupik
+
+Central
+Eastern Niger Fulfulde
+
+Cerma
+
+Chachi
+
+Chamalal
+
+Chamorro
+
+Chavacano
+
+Chayahuita
+
+Chechen
+
+Chiga
+
+Chiltepec Chinantec
+
+Chinese Buriat
+
+Chokwe
+
+Chukot
+
+Chuukese
+
+Chuvash
+
+Cimbrian
+
+Cofán
+
+Congo Swahili
+
+Cook Islands Māori
+
+Cornish
+
+Corsican
+
+Creek
+
+Crimean Tatar
+
+Croatian
+
+Czech
+
+Dagbani
+
+Danish
+
+Dargwa
+
+Dehu
+
+Dendi (Benin)
+
+Dido
+
+Dimli
+
+Dinka
+
+Ditammari
+
+Dolgan
+
+Duala
+
+Dungan
+
+Dutch
+
+Dyan
+
+Dyula
+
+Eastern Arrernte
+
+Eastern Maninkakan
+
+Eastern Mari
+
+Eastern Oromo
+
+Efik
+
+Embu
+
+English
+
+Erzya
+
+Ese Ejja
+
+Esperanto
+
+Even
+
+Evenki
+
+Ewe
+
+Ewondo
+
+Falam Chin
+
+Fanti
+
+Farefare
+
+Faroese
+
+Fe'Fe'
+
+Fijian
+
+Filipino
+
+Finnish
+
+Fon
+
+Foodo
+
+Forest Enets
+
+French
+
+Friulian
+
+Ga
+
+Gagauz
+
+Galician
+
+Ganda
+
+Garifuna
+
+Ga’anda
+
+Gen
+
+German
+
+Gheg Albanian
+
+Gilbertese
+
+Gilyak
+
+Gonja
+
+Gooniyandi
+
+Gourmanchéma
+
+Guadeloupean Creole French
+
+Guinea Kpelle
+
+Gusii
+
+Gwichʼin
+
+Haitian
+
+Hakha Chin
+
+Halh Mongolian
+
+Hani
+
+Hassaniyya
+
+Hausa
+
+Hawaiian
+
+Hiligaynon
+
+Ho
+Chunk
+
+Hopi
+
+Huastec
+
+Hungarian
+
+Hunzib
+
+Hän
+
+Ibibio
+
+Icelandic
+
+Ido
+
+Idoma
+
+Ifè
+
+Igbo
+
+Iloko
+
+Inari Sami
+
+Indonesian
+
+Ingush
+
+Interglossa
+
+Interlingua
+
+Interlingue
+
+Irish
+
+Istro Romanian
+
+Italian
+
+Itelmen
+
+Ixcatlán Mazatec
+
+Jamaican Creole English
+
+Javanese
+
+Jenaama Bozo
+
+Jola
+Fonyi
+
+Judeo
+Tat
+
+K'iche'
+
+Kabardian
+
+Kabiyè
+
+Kabuverdianu
+
+Kabyle
+
+Kaingang
+
+Kako
+
+Kala Lagaw Ya
+
+Kalaallisut
+
+Kalenjin
+
+Kalmyk
+
+Kamba (Kenya)
+
+Kanuri
+
+Kaonde
+
+Kaqchikel
+
+Kara
+Kalpak
+
+Karachay
+Balkar
+
+Karaim
+
+Karata
+
+Karelian
+
+Karo
+
+Kasem
+
+Kashubian
+
+Kazakh
+
+Kekchí
+
+Kenzi/Mattokki
+
+Ket
+
+Khakas
+
+Khanty
+
+Khasi
+
+Khinalugh
+
+Khoekhoe
+
+Kikuyu
+
+Kildin Sami
+
+Kimbundu
+
+Kinyarwanda
+
+Kirghiz
+
+Kirmanjki
+
+Kituba (DRC)
+
+Klingon
+
+Kom (Cameroon)
+
+Komi
+Permyak
+
+Komi
+Zyrian
+
+Kongo
+
+Konzo
+
+Koonzime
+
+Koryak
+
+Koyra Chiini Songhay
+
+Koyraboro Senni Songhai
+
+Krio
+
+Krymchak
+
+Kuanyama
+
+Kumyk
+
+Kusaal
+
+Kven Finnish
+
+Kwak’wala
+
+Kwasio
+
+Kölsch
+
+Ladin
+
+Ladino
+
+Lak
+
+Lakota
+
+Lama
+
+Lamnso'
+
+Langi
+
+Latgalian
+
+Lezghian
+
+Ligurian
+
+Lingala
+
+Lithuanian
+
+Lobi
+
+Lojban
+
+Lombard
+
+Low German
+
+Lower Sorbian
+
+Lozi
+
+Luba
+Katanga
+
+Luba
+Lulua
+
+Lukpa
+
+Lule Sami
+
+Luo (Kenya and Tanzania)
+
+Luxembourgish
+
+Lyele
+
+Láá Láá Bwamu
+
+Maasina Fulfulde
+
+Macedo
+Romanian
+
+Macedonian
+
+Madurese
+
+Makhuwa
+
+Makhuwa
+Meetto
+
+Makonde
+
+Makwe
+
+Malagasy
+
+Malaysian
+
+Malba Birifor
+
+Maltese
+
+Mam
+
+Mamara Senoufo
+
+Mandinka
+
+Mandjak
+
+Mankanya
+
+Mansi
+
+Manx
+
+Maore Comorian
+
+Maori
+
+Mapudungun
+
+Marshallese
+
+Masai
+
+Masana
+
+Matsés
+
+Mauritian Creole
+
+Mbelime
+
+Medumba
+
+Megleno Romanian
+
+Mende (Sierra Leone)
+
+Meriam Mir
+
+Meru
+
+Meta’
+
+Metlatónoc Mixtec
+
+Mezquital Otomi
+
+Mi'kmaq
+
+Minangkabau
+
+Mirandese
+
+Miyobe
+
+Mizo
+
+Moba
+
+Modern Greek
+
+Mohawk
+
+Moksha
+
+Mongolian Buriat
+
+Montagnais
+
+Montenegrin
+
+Mossi
+
+Mundang
+
+Munsee
+
+Murrinh
+Patha
+
+Murui Huitoto
+
+Muslim Tat
+
+Mwani
+
+Ménik
+
+Mískito
+
+Naga Pidgin
+
+Nanai
+
+Nateni
+
+Navajo
+
+Nawdm
+
+Ndonga
+
+Ndrulo
+
+Neapolitan
+
+Nenets
+
+Nganasan
+
+Ngazidja Comorian
+
+Ngiemboon
+
+Ngomba
+
+Nigerian Fulfulde
+
+Niuean
+
+Nobiin
+
+Nogai
+
+Nomatsiguenga
+
+Noon
+
+North Azerbaijani
+
+North Marquesan
+
+North Ndebele
+
+Northeastern Dinka
+
+Northern Altai
+
+Northern Bobo Madaré
+
+Northern Dagara
+
+Northern Kissi
+
+Northern Kurdish
+
+Northern Qiandong Miao
+
+Northern Sami
+
+Northern Uzbek
+
+Northern Yukaghir
+
+Northwestern Ojibwa
+
+Norwegian
+
+Novial
+
+Nuer
+
+Nuuchahnulth
+
+Nyamwezi
+
+Nyanja
+
+Nyankole
+
+Nyemba
+
+Nzima
+
+Occitan
+
+Ojitlán Chinantec
+
+Old Prussian
+
+Omaha
+Ponca
+
+Orma
+
+Orok
+
+Oroqen
+
+Ossetian
+
+Otuho
+
+Palauan
+
+Paluan
+
+Pampanga
+
+Papantla Totonac
+
+Papiamento
+
+Paraguayan Guaraní
+
+Pedi
+
+Phuie
+
+Picard
+
+Pichis Ashéninka
+
+Piemontese
+
+Pijin
+
+Pintupi
+Luritja
+
+Pipil
+
+Pite Sami
+
+Pohnpeian
+
+Polish
+
+Pontic Greek
+
+Portuguese
+
+Potawatomi
+
+Pulaar
+
+Pular
+
+Purepecha
+
+Páez
+
+Quechua
+
+Romanian
+
+Romansh
+
+Rotokas
+
+Rundi
+
+Russian
+
+Russian Buriat
+
+Rusyn
+
+Rutul
+
+Rwa
+
+Saafi
+Saafi
+
+Samburu
+
+Samoan
+
+Sango
+
+Sangu (Tanzania)
+
+Saramaccan
+
+Sardinian
+
+Saxwe Gbe
+
+Scots
+
+Scottish Gaelic
+
+Secoya
+
+Selkup
+
+Sena
+
+Serbian
+
+Serer
+
+Seri
+
+Seselwa Creole French
+
+Shambala
+
+Sharanahua
+
+Shawnee
+
+Shilluk
+
+Shipibo
+Conibo
+
+Shona
+
+Shor
+
+Shuar
+
+Shughni
+
+Sicilian
+
+Silesian
+
+Siona
+
+Sissala
+
+Skolt Sami
+
+Slovak
+
+Slovenian
+
+Soga
+
+Somali
+
+Soninke
+
+South Azerbaijani
+
+South Marquesan
+
+South Ndebele
+
+Southern Altai
+
+Southern Aymara
+
+Southern Bobo Madaré
+
+Southern Dagaare
+
+Southern Nuni
+
+Southern Qiandong Miao
+
+Southern Sami
+
+Southern Samo
+
+Southern Sotho
+
+Southern Yukaghir
+
+Spanish
+
+Squamish
+
+Sranan Tongo
+
+Standard Estonian
+
+Standard Latvian
+
+Standard Malay
+
+Sukuma
+
+Sundanese
+
+Susu
+
+Swahili
+
+Swati
+
+Swedish
+
+Swiss German
+
+Syenara Senoufo
+
+Tabassaran
+
+Tachelhit
+
+Tagalog
+
+Tahitian
+
+Taita
+
+Tajik
+
+Talysh
+
+Tasawaq
+
+Tatar
+
+Tawallammat Tamajaq
+
+Tedim Chin
+
+Tem
+
+Teso
+
+Tetum
+
+Tetun Dili
+
+Thompson
+
+Ticuna
+
+Tigon Mbembe
+
+Tikar
+
+Timne
+
+Tiv
+
+Tiéyaxo Bozo
+
+Tlingit
+
+Toba
+
+Tojolabal
+
+Tok Pisin
+
+Tokelau
+
+Toki Pona
+
+Toma
+
+Tonga (Tonga Islands)
+
+Tonga (Zambia)
+
+Tosk Albanian
+
+Totontepec Mixe
+
+Tsafiki
+
+Tsakhur
+
+Tsonga
+
+Tswana
+
+Tumbuka
+
+Tundra Enets
+
+Turka
+
+Turkish
+
+Turkmen
+
+Tuvalu
+
+Tuvinian
+
+Twi
+
+Tzeltal
+
+Tzotzil
+
+Uab Meto
+
+Udi
+
+Udmurt
+
+Ukrainian
+
+Umbundu
+
+Ume Sami
+
+Upper Guinea Crioulo
+
+Upper Sorbian
+
+Urarina
+
+Urum
+
+Venda
+
+Venetian
+
+Veps
+
+Vietnamese
+
+Vlax Romani
+
+Volapük
+
+Võro
+
+Waama
+
+Waci Gbe
+
+Wallisian
+
+Walloon
+
+Walser
+
+Wamey
+
+Wangaaybuwan
+Ngiyambaa
+
+Waorani
+
+Waray (Philippines)
+
+Warlpiri
+
+Wasa
+
+Wayuu
+
+Welsh
+
+West Central Oromo
+
+West
+Central Limba
+
+Western Abnaki
+
+Western Frisian
+
+Western Mari
+
+Western Niger Fulfulde
+
+Wik
+Mungkan
+
+Winyé
+
+Wiradjuri
+
+Wolof
+
+Xavánte
+
+Xhosa
+
+Xwela Gbe
+
+Yagnobi
+
+Yagua
+
+Yakut
+
+Yanesha'
+
+Yangben
+
+Yanomamö
+
+Yao
+
+Yapese
+
+Yindjibarndi
+
+Yom
+
+Yoruba
+
+Yucateco
+
+Zapotec
+
+Zarma
+
+Zulu
+
+Zuni
+
+Záparo
