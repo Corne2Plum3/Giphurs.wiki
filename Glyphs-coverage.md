@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is outdated.
+
 List of all glyphs covered by the fonts (given by their unicode value).
 
 As of version **1.0.0**, there are a total of **2557** glyphs (excluding glyphs variants)
