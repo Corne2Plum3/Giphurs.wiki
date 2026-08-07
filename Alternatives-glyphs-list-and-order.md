@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is outdated.
+
 List of glyphs which doesn't have a fixed unicode value **on the source files**, as of version **1.0.0**.
 
 1. Small caps (`.sc`)
