@@ -1,4 +1,5 @@
-Updated to version **1.0.0**.
+> [!WARNING]
+> This page is outdated (last update **1.000** but is still valid as of **3.000**).
 
 # Numbers related features
 
